@@ -1,0 +1,4 @@
+model_name,precision,recall,f1,roc_auc,pr_auc,threshold,tn,fp,fn,tp,train_time_sec,inference_time_ms,best_params,cv_recall_mean,cv_recall_std,cv_precision_mean,cv_precision_std
+Random Forest,0.7016,0.6905,0.696,0.9517,0.8126,0.5829,592,37,39,87,-6.32,4.3,"{'n_estimators': 200, 'max_depth': 7, 'class_weight': 'balanced'}",0.7901,0.0413,0.635,0.0353
+LightGBM,0.7,1.0,0.8235,0.9953,0.9576,0.0404,575,54,0,126,6.6,0.98,"{'n_estimators': 200, 'max_depth': 7, 'learning_rate': 0.1, 'class_weight': 'balanced'}",0.8535,0.0192,0.9041,0.0167
+SVM,0.703,0.9206,0.7973,0.98,0.9059,0.1621,580,49,10,116,0.21,2.19,"{'estimator__kernel': 'rbf', 'estimator__C': 10}",0.7782,0.0427,0.842,0.041

@@ -1,0 +1,2 @@
+model,precision,recall,auc,threshold,test_size,as_of_date
+final_lightgbm,0.88,0.929,0.991,0.0404,755,19122025

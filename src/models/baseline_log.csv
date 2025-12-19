@@ -1,0 +1,3 @@
+model,Precision,Recall,F1,ROC_AUC,PR_AUC,train_time,test_time,as_of_date,precision,recall,threshold
+LogisticRegression,0.4925,0.7857,0.6055,0.8785,0.6571,1.02,0.0076,14122025,,,
+baseline_logistic_regression,,,,,,,,19122025,0.711,0.429,0.5

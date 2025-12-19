@@ -1,0 +1,19 @@
+column,missing_%,outlier_summary,corr,ratio_not_0,last_Null Count,as_of_date
+Tenure,0.0,0.0005,-0.34,0.9197,0,20251214
+PreferredLoginDevice,0.0,0.0,0.0693,,0,20251214
+CityTier,0.0,0.0,0.0739,1.0,0,20251214
+WarehouseToHome,0.0,0.0005,0.0873,1.0,0,20251214
+PreferredPaymentMode,0.0,0.0,0.1399,,0,20251214
+Gender,0.0,0.0,0.0258,,0,20251214
+HourSpendOnApp,0.0,0.0011,0.0608,0.9997,0,20251214
+NumberOfDeviceRegistered,0.0,0.0694,0.149,1.0,0,20251214
+PreferedOrderCat,0.0,0.0,0.2649,,0,20251214
+SatisfactionScore,0.0,0.0,0.0958,1.0,0,20251214
+MaritalStatus,0.0,0.0,0.1522,,0,20251214
+NumberOfAddress,0.0,0.0008,0.0763,1.0,0,20251214
+Complain,0.0,0.0,0.2381,,0,20251214
+OrderAmountHikeFromlastYear,0.0,0.0061,0.0172,1.0,0,20251214
+CouponUsed,0.0,0.1052,0.011,0.8384,0,20251214
+OrderCount,0.0,0.1118,-0.002,1.0,0,20251214
+DaySinceLastOrder,0.0,0.0061,-0.1393,0.9452,0,20251214
+CashbackAmount,0.0,0.0109,-0.0588,0.9989,0,20251214

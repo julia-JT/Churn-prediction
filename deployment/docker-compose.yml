@@ -1,0 +1,47 @@
+services:
+  # === PostgreSQL: хранилище данных ===
+  postgres:
+    image: postgres:16
+    container_name: postgres
+    environment:
+      POSTGRES_DB: ecommerce
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: pass
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ../sql:/docker-entrypoint-initdb.d
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U user -d ecommerce"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # === FastAPI: inference API ===
+  fastapi:
+    build:
+      context: ..
+      dockerfile: api/Dockerfile
+    container_name: fastapi
+    ports:
+      - "8000:8000"
+    environment:
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_NAME: ecommerce
+      DB_USER: user
+      DB_PASS: pass
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      # ← Исправлено: монтируем src/models → /app/models
+      - ..:/app
+    working_dir: /app
+    command: uvicorn api.main:app --host 0.0.0.0 --port 8000 --reload
+      # ← Опционально: raw-данные не нужны в API, уберите, если не используете
+      # - ../data/raw:/app/data/raw
+
+volumes:
+  postgres_data:
